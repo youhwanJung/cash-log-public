@@ -1,0 +1,180 @@
+name: cash_log_app
+description: "가계부 어플"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  go_router: ^15.1.2
+  provider: ^6.1.5+1
+  get_it: ^8.0.0
+  injectable: ^2.0.0
+  flutter_localization: ^0.2.0
+
+  dio: ^5.4.0
+  retrofit: ^4.0.0
+  json_annotation: ^4.9.0
+  pretty_dio_logger: ^1.3.1
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.5.3
+  flutter_dotenv: ^6.0.0
+  table_calendar: ^3.1.3
+  lottie: ^3.2.0
+  visibility_detector: ^0.4.0+2
+  fl_chart: ^0.70.2
+  flutter_svg: ^2.2.3
+  flutter_slidable: ^4.0.3
+  font_awesome_flutter: ^10.12.0
+  google_mlkit_text_recognition: ^0.15.1
+  image_picker: ^1.2.1
+  permission_handler: ^12.0.1
+  camera: ^0.11.3
+  animations: ^2.1.1
+  image: ^4.7.2
+  url_launcher: ^6.3.2
+  flutter_contacts_service: ^0.0.3
+  flutter_contacts: ^1.1.9+2
+  http_parser: ^4.1.2
+  fluentui_system_icons: ^1.1.273
+  flutter_phoenix: ^1.1.1
+
+  intl: any
+  path_provider: any
+  http: any
+  path: any
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+  share_plus: ^12.0.2
+  kakao_flutter_sdk_share: ^2.0.0+1
+  flutter_html: ^3.0.0
+  kakao_flutter_sdk: ^2.0.0+1
+  flutter_naver_login: ^2.1.1
+  google_sign_in: ^7.2.0
+  firebase_core: ^4.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: ^2.0.0
+  build_runner: ^2.11.0
+  retrofit_generator: ^10.2.1
+  json_serializable: ^6.7.1
+  flutter_lints: ^4.0.0
+
+flutter_native_splash:
+  color: '#FFFFFF'
+  image: assets/png/app_logo.png
+  android: true
+  ios: true
+  color_dark: '#000000'
+  fullscreen: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/png/logo_1024x1024.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/png/free-icon-cash-4549534.png
+    - assets/png/free-icon-leader-18610713.png
+    - assets/png/free-icon-editing-18610331.png
+    - assets/png/free-icon-history-18610423.png
+    - assets/png/free-icon-deadline-18610900.png
+    - assets/png/free-icon-catalog-18610456.png
+    - assets/png/main_top.png
+    - assets/png/Toss_Symbol_Primary.png
+    - assets/png/app_logo.png
+    - assets/png/logo_1024x1024.png
+
+    - assets/lottie/Mobile Investment.json
+    - assets/lottie/Notification bell.json
+    - assets/lottie/Finance App.json
+    - assets/lottie/Progress Bar and Task Completion.json
+    - assets/lottie/Verification Badge.json
+    - assets/lottie/scanner.json
+
+    - assets/svg/undraw_writing-online_x665.svg
+    - assets/svg/free-icon-font-add-3914663.svg
+    - assets/svg/free-icon-font-ballot-7653156.svg
+    - assets/svg/free-icon-font-bell-ring-3914225.svg
+    - assets/svg/free-icon-font-time-past-3917309.svg
+    - assets/svg/free-icon-font-users-alt-5069156.svg
+    - assets/svg/brand-name-Arial-Unicode-MS-font.svg
+    - assets/svg/brand-name-hi-melody-font.svg
+    - assets/svg/brand-name.svg
+    - assets/svg/LOGIN.svg
+    - assets/svg/SIGN_UP.svg
+
+    - assets/svg/fluent_add-24-regular.svg
+    - assets/svg/fluent_alert-24-regular.svg
+    - assets/svg/fluent_arrow-left-24-regular.svg
+    - assets/svg/fluent_barcode-scanner-24-filled.svg
+    - assets/svg/fluent_barcode-scanner-24-regular.svg
+    - assets/svg/fluent_calendar-24-filled.svg
+    - assets/svg/fluent_calendar-24-regular.svg
+    - assets/svg/fluent_checkmark-24-filled.svg
+    - assets/svg/fluent_checkmark-circle-24-filled.svg
+    - assets/svg/fluent_chevron-down-24-regular.svg
+    - assets/svg/fluent_chevron-left-24-regular.svg
+    - assets/svg/fluent_chevron-right-24-regular.svg
+    - assets/svg/fluent_chevron-up-24-regular.svg
+    - assets/svg/fluent_dismiss-24-regular.svg
+    - assets/svg/fluent_dismiss-circle-24-filled.svg
+    - assets/svg/fluent_error-circle-24-filled.svg
+    - assets/svg/fluent_eye-24-regular.svg
+    - assets/svg/fluent_eye-off-24-regular.svg
+    - assets/svg/fluent_home-24-filled.svg
+    - assets/svg/fluent_image-24-regular.svg
+    - assets/svg/fluent_info-24-filled.svg
+    - assets/svg/fluent_more-vertical-24-regular.svg
+    - assets/svg/fluent_navigation-24-regular.svg
+    - assets/svg/fluent_people-24-filled.svg
+    - assets/svg/fluent_people-24-regular.svg
+    - assets/svg/fluent_person-24-filled.svg
+    - assets/svg/fluent_receipt-24-filled.svg
+    - assets/svg/fluent_receipt-24-regular.svg
+    - assets/svg/fluent_scan-camera-24-regular.svg
+    - assets/svg/fluent_search-24-regular.svg
+    - assets/svg/fluent_share-android-24-regular.svg
+    - assets/svg/fluent_square-hint-24-regular.svg
+    - assets/svg/fluent_subtract-24-regular.svg
+    - assets/svg/fluent_warning-24-filled.svg
+    - assets/svg/loading.svg
+    - assets/svg/logo_naver.svg
+    - assets/svg/logo_google.svg
+    - assets/svg/logo_kakaotalk.svg
+    - assets/svg/Toss_Symbol_Primary.svg
+    - assets/svg/Logo.svg
+    - assets/svg/kakao_icon.svg
+    - assets/svg/google_icon.svg
+    - assets/svg/naver_icon.svg
+    - assets/svg/fluent-chat-help-24-filled.svg
+    - assets/svg/fluent-chat-multiple-24-filled.svg
+
+  fonts:
+    - family: Pretendard
+      fonts:
+        - asset: assets/fonts/Pretendard-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Pretendard-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Pretendard-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Pretendard-Light.ttf
+          weight: 300
